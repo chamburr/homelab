@@ -1,5 +1,7 @@
 #!/bin/sh
 
+set -e
+
 prepare() {
   ansible-galaxy collection install -r ansible/requirements.yml > /dev/null
 }

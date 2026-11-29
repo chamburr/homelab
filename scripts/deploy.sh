@@ -1,5 +1,7 @@
 #!/bin/sh
 
+set -e
+
 prepare() {
   eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 
