@@ -96,8 +96,8 @@ everything on the controller and Kubernetes nodes!
 My infrastructure currently consists of multiple nodes with the following specifications.
 
 - Gateway, Controller, Talos 1: Miniroute R1, Intel N100, 16GB RAM, 512GB SSD
-- Talos 2: ThinkCenter M920x, Intel i5-8600T, 32GB RAM, 256GB + 1TB SSD
-- Talos 3: ThinkCenter M920x, Intel i5-8600T, 32GB RAM, 256GB + 1TB SSD
+- Talos 2: ThinkCentre M920x, Intel i5-8600T, 32GB RAM, 256GB + 1TB SSD
+- Talos 3: ThinkCentre M920x, Intel i5-8600T, 32GB RAM, 256GB + 1TB SSD
 
 ## License
 
