@@ -1,5 +1,7 @@
 #!/bin/sh
 
+set -e
+
 lintYaml() {
   echo 'Linting yaml...'
 
