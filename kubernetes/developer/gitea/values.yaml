@@ -12,7 +12,7 @@ controllers:
           GITEA__oauth2__ENABLED: false
           GITEA__git__MAX_DIFF_LINES: 10000
           GITEA__git__MAX_DIFF_FILES: 300
-          GITEA__git__GC_ARGS: --aggresive --auto
+          GITEA__git__GC_ARGS: --aggressive --auto
           GITEA__service__DISABLE_REGISTRATION: true
           GITEA__service__ENABLE_NOTIFY_MAIL: true
           GITEA__service__ENABLE_TIMETRACKING: false
