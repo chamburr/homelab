@@ -4,7 +4,7 @@ controllers:
       main:
         image:
           repository: quay.io/hwdsl2/ipsec-vpn-server
-          tag: latest@sha256:9cd5c2850937f05e48eae1d53c00c30db4c7b2302b793bc0b67d5a59c5aecfc9
+          tag: latest@sha256:3cb798f645d2052210b74fa2f8d4edf83f8042e3001ecb222e2f42b106f2029c
         args:
           - /bin/sh
           - -c
@@ -30,7 +30,7 @@ controllers:
           VPN_DNS_NAME: chamburr.xyz
           VPN_DNS_SRV1: adguard-dns.networking.svc.cluster.local
           VPN_DNS_SRV2: ""
-          VPN_DISABLE_IPSEC_L2TP: true
+          VPN_DISABLE_IPSEC_L2TP: "yes"
         probes:
           liveness:
             enabled: false
