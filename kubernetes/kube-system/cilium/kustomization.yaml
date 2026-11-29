@@ -4,7 +4,7 @@ helmCharts:
   - name: cilium
     version: 1.20.5
     repo: https://helm.cilium.io
-    releaseName: external-secrets
+    releaseName: cilium
     namespace: kube-system
     includeCRDs: true
     valuesFile: values.yaml
