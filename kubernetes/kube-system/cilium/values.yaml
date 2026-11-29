@@ -73,7 +73,8 @@ ipam:
   mode: kubernetes
 kubeProxyReplacement: true
 kubeProxyReplacementHealthzBindAddr: 0.0.0.0:10256
-localRedirectPolicy: true
+localRedirectPolicies:
+  enabled: true
 enableIPv4BIGTCP: true
 ipv4NativeRoutingCIDR: 10.244.0.0/16
 loadBalancer:
