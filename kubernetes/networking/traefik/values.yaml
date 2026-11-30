@@ -40,7 +40,7 @@ ports:
         - networking-global-headers@kubernetescrd
 tlsOptions:
   default:
-    minVersion: VersionTLS10
+    minVersion: VersionTLS12
     maxVersion: VersionTLS13
     sniStrict: false
 service:
