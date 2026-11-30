@@ -8,6 +8,7 @@
     "github>chamburr/homelab//.renovate/auto-merge",
     "github>chamburr/homelab//.renovate/commit-message",
     "github>chamburr/homelab//.renovate/manager",
+    "github>chamburr/homelab//.renovate/overrides",
     "github>chamburr/homelab//.renovate/pr-label"
   ],
   "onboarding": false,
