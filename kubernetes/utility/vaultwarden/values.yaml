@@ -62,6 +62,19 @@ ingress:
             service:
               identifier: main
               port: http
+  admin:
+    className: traefik
+    annotations:
+      traefik.ingress.kubernetes.io/router.middlewares: >-
+        networking-global-internal-only@kubernetescrd
+    hosts:
+      - host: bitwarden.chamburr.xyz
+        paths:
+          - path: /admin
+            pathType: Prefix
+            service:
+              identifier: main
+              port: http
 persistence:
   data:
     existingClaim: vaultwarden
