@@ -5,6 +5,9 @@ controllers:
         image:
           repository: ghcr.io/home-assistant/home-assistant
           tag: 2026.11.3
+    pod:
+      hostNetwork: true
+      dnsPolicy: ClusterFirstWithHostNet
 service:
   main:
     controller: main
@@ -12,6 +15,16 @@ service:
     ports:
       http:
         port: 8123
+  homekit:
+    controller: main
+    type: LoadBalancer
+    annotations:
+      lbipam.cilium.io/ips: 192.168.123.34
+    ports:
+      homekit:
+        port: 21063
+        protocol: TCP
+        targetPort: 21063
 ingress:
   main:
     className: traefik
