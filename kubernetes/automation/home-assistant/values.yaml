@@ -25,6 +25,10 @@ service:
         port: 21063
         protocol: TCP
         targetPort: 21063
+      govee:
+        port: 4002
+        protocol: UDP
+        targetPort: 4002
 ingress:
   main:
     className: traefik
