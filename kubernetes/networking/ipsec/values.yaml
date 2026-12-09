@@ -4,7 +4,7 @@ controllers:
       main:
         image:
           repository: quay.io/hwdsl2/ipsec-vpn-server
-          tag: latest@sha256:3cb798f645d2052210b74fa2f8d4edf83f8042e3001ecb222e2f42b106f2029c
+          tag: latest@sha256:e1e4b5efeac2507ec4215957c52a28acca63788972dfe0b0746810307b7b21a9
         args:
           - /bin/sh
           - -c
