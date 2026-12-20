@@ -4,7 +4,7 @@ controllers:
       main:
         image:
           repository: docker.io/ollama/ollama
-          tag: 0.40.23
+          tag: 0.40.25
 service:
   main:
     controller: main
