@@ -5,7 +5,7 @@ metadata:
 spec:
   talos:
     # renovate source=docker name=ghcr.io/siderolabs/talos
-    version: v1.14.8
+    version: v1.15.0
   healthChecks:
     - apiVersion: v1
       kind: Node
